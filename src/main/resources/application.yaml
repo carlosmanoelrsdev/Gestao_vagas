@@ -16,3 +16,4 @@ spring:
     token:
       secret: "JavaSecret"
       candidate: "JavaSecretCandidate"
+      sonar: "sqp_b4a8fae997cb42e363d504041affedda8977737e"
