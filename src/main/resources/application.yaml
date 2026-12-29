@@ -3,9 +3,9 @@ spring:
     name: gestao_vagas
 
   datasource:
-    url: jdbc:postgresql://localhost:5433/gestao_vagas
-    username: admin
-    password: admin
+    url: ${JDBC_DATABASE_URL}
+    username: ${POSTGRES_USER}
+    password: ${POSTGRES_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
@@ -17,3 +17,20 @@ spring:
       secret: "JavaSecret"
       candidate: "JavaSecretCandidate"
       sonar: "sqp_b4a8fae997cb42e363d504041affedda8977737e"
+
+management:
+  endpoints:
+    access:
+      default: none
+    web:
+      exposure:
+        include: "health,metrics,prometheus"
+
+  endpoint:
+    health:
+      show-details: always
+      access: unrestricted
+    metrics:
+      access: read_only
+    prometheus:
+      access: unrestricted

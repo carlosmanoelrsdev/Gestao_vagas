@@ -35,3 +35,7 @@ build/
 #Ambiente
 .env
 
+#sonar
+.sonar
+-Dsonar.projectKey=gestao_vagas
+
