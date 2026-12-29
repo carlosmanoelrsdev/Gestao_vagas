@@ -27,7 +27,6 @@ import java.util.UUID;
 
 @RestController
 @RequestMapping("/candidate")
-@PreAuthorize("hasRole('CANDIDATE')")
 public class CandidateController {
 
     @Autowired
